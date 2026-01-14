@@ -106,7 +106,7 @@
             <button @click="isVisible = false" class="text-gray-600 hover:text-black text-3xl p-2">&times;</button>
           </div>
           <div class="flex-1 overflow-y-auto p-2 md:p-4 bg-gray-300 text-center">
-            <img src="../assets/resumee.png" alt="My resume" class="inline-block w-full h-auto rounded shadow-md" />
+            <img src="../assets/resumee.PNG" alt="My resume" class="inline-block w-full h-auto rounded shadow-md" />
           </div>
         </div>
       </div>
